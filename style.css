@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stroburry IA 🍓</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2 class="logo">🍓 Stroburry IA</h2>
+
+    <input type="text" id="topicSearch" placeholder="Search topics..." />
+    <div id="topicsList" class="topics"></div>
+
+    <div class="language-box">
+      <h3>🌐 Language</h3>
+      <select id="languageSelect">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="ko">한국어</option>
+        <option value="de">Deutsch</option>
+      </select>
+    </div>
+
+    <div class="admin-box">
+      <h3>🔒 Admin</h3>
+      <input type="password" id="adminCodeInput" placeholder="Enter admin code..." />
+      <button id="adminBtn">Activate Admin</button>
+
+      <div id="adminPanel" style="display:none;">
+        <p id="adminStatus">✅ Admin Mode Enabled</p>
+        <button id="viewMemoryBtn">📂 View Memory</button>
+        <button id="clearMemoryBtn">🗑️ Clear Memory</button>
+        <button id="exportMemoryBtn">⬇️ Export Memory</button>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="darkModeBtn">🌙 Dark Mode</button>
+      <button id="clearBtn">🧹 Clear Chat</button>
+      <button id="downloadBtn">⬇️ Download Chat</button>
+    </div>
+
+    <div class="footer">
+      <p>🍓 Stroburry IA (Offline)</p>
+      <p style="font-size:11px; opacity:0.6;">No API required</p>
+    </div>
+  </div>
+
+  <!-- CHAT -->
+  <div class="chat-area">
+    <div class="chat-header">
+      <h2 id="chatTitle">General Chat 🍓</h2>
+    </div>
+
+    <div id="chatBox" class="chat-box"></div>
+    <div id="typingIndicator" class="typing" style="display:none;">🍓 Stroburry is thinking...</div>
+
+    <div class="input-area">
+      <input type="text" id="userInput" placeholder="Type your message..." />
+      <button id="sendBtn">Send</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
